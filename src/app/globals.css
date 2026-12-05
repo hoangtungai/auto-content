@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #12141a;
+  --color-brand: #16a34a;
+  --color-brand-soft: #dcfce7;
+}
+
+:root {
+  color-scheme: light;
+}
+
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-weight: 800;
+  src: url("/fonts/BeVietnamPro-ExtraBold.ttf");
+}
+
+body {
+  @apply bg-[#f4f3ef] text-ink antialiased;
+}
+
+@utility card {
+  @apply rounded-2xl border border-black/5 bg-white shadow-[0_1px_2px_rgba(0,0,0,.04),0_8px_24px_-12px_rgba(0,0,0,.08)];
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-40;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-white hover:bg-black;
+}
+@utility btn-brand {
+  @apply btn bg-brand text-white hover:bg-green-700;
+}
+@utility btn-ghost {
+  @apply btn border border-black/10 bg-white text-ink hover:bg-black/[.03];
+}
+@utility btn-danger {
+  @apply btn border border-red-200 bg-white text-red-600 hover:bg-red-50;
+}
+
+@utility field {
+  @apply w-full rounded-xl border border-black/10 bg-white px-3 py-2 text-sm outline-none transition focus:border-ink/40 focus:ring-4 focus:ring-black/5;
+}
+@utility label {
+  @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-black/45;
+}

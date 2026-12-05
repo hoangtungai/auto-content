@@ -1,0 +1,26 @@
+# dependencies / caches
+node_modules/
+.npm-cache/
+.venv/
+__pycache__/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets — tokens are as sensitive as passwords
+.env
+.env.local
+data/
+
+# user media and generated files (large)
+input/
+output/
+work/
+.hyperframes/
+media/*.mp4
+media/*.png
+
+.DS_Store
+npm-debug.log*
+.claude/settings.local.json
